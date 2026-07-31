@@ -1,0 +1,6 @@
+Problem Statement
+Individual retail investors often found variety of websites & tools like moneycontrol, Zerodha etc which allows them to track their stock portfolio. these tools only give them visbility of what thier holdings are and how much wealth they are holding. 
+
+The retail investor often buy stocks based on thoir research or advice from thier well wishers. however, they struggle to assess the ongoing performance and health of the stocks they own depending on change in fundamentals, policies or changes in geopolitical alignment. As doing this ongoing assessment requires spending time studying various parameter, how that inducstries are performing, reading quarterly reports etc. the activity is time consuming and requires a level of financial market intelligence to keep the portfolio healthy and performant. This lack of information restricts the ability of the retail investor to take timely actions in terms of making a decision to buy and accomodate specific stock or avoid buying at current levels or exit any position
+
+to solve this problem of retail investor, AI powered Portfolio-os provides a simple platform which enables users to review their portfolio health and AI powered engine does the current assessment of each stock and provide future guidance. based on these inputs, a retail investor can take informed decision.
